@@ -8,7 +8,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;0,600;1,500&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js')</script>
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
 
@@ -24,68 +26,75 @@
     </nav>
   </header>
 
+
   <main>
     <section class="hero" id="inicio">
-      <div class="conteudo">
+      <div class="hero-cena" id="cena">
+        <img class="l l-fundo" src="fundo-hero.jpg" alt="" aria-hidden="true" fetchpriority="high">
+        <div class="l l-moldura" aria-hidden="true"></div>
+        <div class="l l-foto hero-foto skeleton"><img src="wanessa.jpg" alt="Wanessa Walcafre segurando pincéis de maquiagem" fetchpriority="high"></div>
+        <img class="l l-frente f-blush" src="item-blush.png" alt="" aria-hidden="true">
+        <img class="l l-frente f-po" src="item-po.png" alt="" aria-hidden="true">
         <div class="hero-texto">
           <h1>Wanessa<br>Walcafre<br>Makeup</h1>
-          <p>Maquiagem para noivas, formaturas, festas e ensaios. Pele bonita, olhar marcante e o seu jeito de ser sempre em primeiro lugar. Atendimento em Mauá e Santo André.</p>
+          <p>Maquiagem para noivas, formaturas, festas e ensaios &bull; Mauá e Santo André</p>
           <div class="botoes">
-            <!-- TROQUE o número do WhatsApp: 55 + DDD + número, só dígitos -->
-            <a class="btn" href="https://wa.me/5511900000000?text=Ol%C3%A1%2C%20Wanessa!%20Quero%20agendar%20uma%20maquiagem.">Agendar pelo WhatsApp</a>
+            <a class="btn" href="https://wa.me/5511981516074?text=Ol%C3%A1%2C%20Wanessa!%20Quero%20agendar%20uma%20maquiagem.">Agendar pelo WhatsApp</a>
             <a class="btn btn-leve" href="#trabalhos">Ver trabalhos</a>
           </div>
-        </div>
-        <div class="hero-arco"><img src="wan.png" alt="Wanessa Walcafre"></div>
         </div>
       </div>
     </section>
 
     <section class="secao" id="servicos">
       <div class="conteudo">
-        <h2>Serviços</h2>
+        <h2 class="revelar">Serviços</h2>
         <ul class="servicos">
-          <li><h3>Noivas</h3><p>Teste e maquiagem do grande dia, com pele que dura da cerimônia à festa.</p></li>
-          <li><h3>Madrinhas e convidadas</h3><p>Produção individual ou em grupo, combinando com o vestido e o estilo de cada uma.</p></li>
-          <li><h3>Formaturas de 15 anos</h3><p>Maquiagem que aparece bem nas fotos e continua bonita até o fim da noite.</p></li>
-          <li><h3>Ensaios e fotos</h3><p>Acabamento pensado para câmera, em estúdio ou ao ar livre.</p></li>
-          <li><h3>Maquiagem social</h3><p>Para festas, jantares, eventos e todo dia em que você quiser se sentir bem.</p></li>
+          <li class="revelar"><h3>Noivas</h3><p>Teste e maquiagem do grande dia, com pele que dura da cerimônia à festa</p></li>
+          <li class="revelar"><h3>Madrinhas e convidadas</h3><p>O mais pedido e que o público ama</p></li>
+          <li class="revelar"><h3>Maquiagem social</h3><p>Para festas, jantares, eventos e makes para o dia a dia, que eleva sua beleza.</p></li>
         </ul>
       </div>
     </section>
 
     <section class="secao secao-rosa" id="trabalhos">
       <div class="conteudo">
-        <h2>Trabalhos</h2>
-        <!-- Para usar fotos reais: dentro de cada <figure class="foto"> coloque <img src="foto1.jpg" alt="Descrição da foto"> -->
+        <h2 class="revelar">Trabalhos</h2>
         <div class="galeria">
-          <figure class="foto f1"><figcaption>Noivas</figcaption></figure>
-          <figure class="foto f2"><figcaption>Madrinhas</figcaption></figure>
-          <figure class="foto f3"><figcaption>Formaturas</figcaption></figure>
-          <figure class="foto f4"><figcaption>Ensaios</figcaption></figure>
-          <figure class="foto f5"><figcaption>Social</figcaption></figure>
-          <figure class="foto f6"><figcaption>15 anos</figcaption></figure>
+          <figure class="foto f1 skeleton revelar"><button class="foto-abrir" type="button" aria-label="Ampliar foto: Noivas"><img src="noivas.jpg" alt="Maquiagem suave e luminosa, cabelo ondulado, em um salão" loading="lazy"></button><figcaption>Noivas</figcaption></figure>
+          <figure class="foto f2 skeleton revelar"><button class="foto-abrir" type="button" aria-label="Ampliar foto: Madrinhas"><img src="madrinhas.jpg" alt="Maquiagem dourada com cílios marcados e batom nude, vestido de lantejoulas" loading="lazy"></button><figcaption>Madrinhas</figcaption></figure>
+          <figure class="foto f3 skeleton revelar"><button class="foto-abrir" type="button" aria-label="Ampliar foto: Formaturas"><img src="formaturas.jpg" alt="Maquiagem com olhos cobreados e delineado, batom rosado" loading="lazy"></button><figcaption>Formaturas</figcaption></figure>
+          <figure class="foto f4 skeleton revelar"><button class="foto-abrir" type="button" aria-label="Ampliar foto: Ensaios"><img src="ensaios.jpg" alt="Maquiagem rosada com brilho nos olhos, robe de cetim e fundo de flores" loading="lazy"></button><figcaption>Ensaios</figcaption></figure>
+          <figure class="foto f5 skeleton revelar"><button class="foto-abrir" type="button" aria-label="Ampliar foto: Social"><img src="social.jpg" alt="Maquiagem social com sorriso, cabelo longo ondulado e vestido dourado" loading="lazy"></button><figcaption>Social</figcaption></figure>
+          <figure class="foto f6 skeleton revelar"><button class="foto-abrir" type="button" aria-label="Ampliar foto: 15 anos"><img src="15-anos.jpg" alt="Maquiagem para festa de 15 anos, olhos azuis em destaque e vestido preto" loading="lazy"></button><figcaption>15 anos</figcaption></figure>
         </div>
       </div>
     </section>
 
     <section class="secao" id="sobre">
       <div class="conteudo sobre">
-        <h2>Sobre a Wanessa</h2>
-        <div>
-          <p>Wanessa é maquiadora e atende com hora marcada, dando atenção a cada detalhe: o tom da pele, o formato do rosto e o que você imagina para o seu evento.</p>
-          <p>O objetivo é simples: você se olhar no espelho e se reconhecer, só que com um brilho a mais.</p>
+        <div class="sobre-titulo revelar">
+          <h2>Sobre a Wanessa</h2>
+          <div class="paleta-mini" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+        </div>
+        <div class="sobre-texto revelar">
+          <p class="lead">Wanessa é maquiadora e atende com hora marcada, dando atenção a cada detalhe: o tom da pele, o formato do rosto e o que você imagina para o seu evento.</p>
+          <blockquote>O objetivo é simples: você se olhar no espelho e se reconhecer, só que com um brilho a mais.</blockquote>
+          <ul class="selos">
+            <li>Atendimento com hora marcada</li>
+            <li>Mauá e Santo André</li>
+          </ul>
         </div>
       </div>
     </section>
 
     <section class="secao secao-escura" id="contato">
-      <div class="conteudo contato">
+      <div class="conteudo contato revelar">
         <h2>Vamos combinar o seu dia?</h2>
         <p>Chame no WhatsApp com a data, o local e o tipo de evento. A Wanessa atende em Mauá e Santo André e responde com horários e orçamento.</p>
         <div class="botoes">
-          <a class="btn btn-claro" href="https://wa.me/5511900000000?text=Ol%C3%A1%2C%20Wanessa!%20Quero%20agendar%20uma%20maquiagem.">Chamar no WhatsApp</a>
-          <a class="btn btn-contorno" href="https://www.instagram.com/wanwalcafre_makeup/?__d=1utm_sourceig_embed">Ver o Instagram</a>
+          <a class="btn btn-claro" href="https://wa.me/5511981516074?text=Ol%C3%A1%2C%20Wanessa!%20Quero%20agendar%20uma%20maquiagem.">Chamar no WhatsApp</a>
+          <a class="btn btn-contorno" href="https://www.instagram.com/wanwalcafre_makeup/" target="_blank" rel="noopener">Ver o Instagram</a>
         </div>
       </div>
     </section>
@@ -94,6 +103,12 @@
   <footer class="rodape">
     <p>© 2026 Wanessa Walcafre Makeup</p>
   </footer>
+
+  <dialog id="ampliada" aria-label="Foto ampliada">
+    <button type="button" class="fechar" aria-label="Fechar">×</button>
+    <img alt="">
+    <p></p>
+  </dialog>
 
 </body>
 </html>
