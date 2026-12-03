@@ -1,5 +1,8 @@
 # Wanessa Walcafre Makeup
 
+<img width="1584" height="672" alt="preview" src="https://github.com/user-attachments/assets/1e2648e5-74ff-43d8-aa8d-bcb40be12b3e" />
+
+
 Landing page profissional desenvolvida para a maquiadora **Wanessa Walcafre**, com foco em agendamentos rápidos via WhatsApp e apresentação de portfólio de serviços (noivas, madrinhas, formaturas, ensaios e maquiagem social) com atendimento em Mauá e Santo André (SP).
 
 🔗 **Acesse o site online:** [wan.walcafremakeup.workers.dev](https://wan.walcafremakeup.workers.dev/)
