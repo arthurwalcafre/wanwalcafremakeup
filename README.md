@@ -29,5 +29,5 @@ Landing page profissional desenvolvida para a maquiadora **Wanessa Walcafre**, c
 ├── index.html      # Estrutura principal da página
 ├── style.css       # Estilização, paleta de cores e responsividade
 ├── script.js       # Fechamento automático do menu mobile
-├── wan.png         # Foto principal da seção Hero
-└── README.md       # Documentação do projeto
+├── README.md       # Documentação do projeto
+└── jpeg's          # imagens do site
