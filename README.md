@@ -6,11 +6,11 @@ Landing page profissional desenvolvida para a maquiadora **Wanessa Walcafre**, c
 
 ## Funcionalidades
 
-- **Design Responsivo (Mobile-First):** Layout adaptável para celulares, tablets e computadores.
-- **Agendamento Direto:** Botões de chamada para ação (CTA) integrados com link direto para o WhatsApp e mensagem pré-preenchida.
-- **Navegação Fluida:** Rolagem suave (`scroll-behavior: smooth`) entre seções e menu mobile que fecha automaticamente ao selecionar um item.
-- **Galeria Assimétrica:** Grade visual personalizada para destaque dos trabalhos realizados.
-- **Acessibilidade e Performance:** Uso de HTML semântico, suporte a `prefers-reduced-motion` e carregamento leve sem dependências externas pesadas.
+- **Design responsivo (Mobile-First):** Layout que se adapta para celulares, tablets e todos os dispositivos.
+- **Agendamento direto:** Botões de chamada para ação (CTA) integrados com link direto para o Instagram profissional e WhatsApp com mensagem pré-preenchida.
+- **Navegação fluida:** Rolagem suave (`scroll-behavior: smooth`) entre seções e menu mobile que fecha automaticamente ao selecionar um item.
+- **Galeria de resultados:** Grade visual personalizada para destaque dos trabalhos realizados.
+- **Acessibilidade e performance:** Uso de HTML semântico, suporte a `prefers-reduced-motion` e carregamento leve sem dependências externas pesadas.
 
 ## Tecnologias Utilizadas
 
